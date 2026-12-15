@@ -1,4 +1,4 @@
-# lightpanda 项目约定
+# ai_web_fetch 项目约定
 
 本目录提供「URL → Markdown」本机 HTTP 服务，基于 Lightpanda Browser（官方二进制 + FastAPI 包装）。
 

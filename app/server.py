@@ -11,7 +11,7 @@ from urllib.parse import urlparse
 from fastapi import FastAPI, HTTPException, Query
 from pydantic import BaseModel, Field
 
-logger = logging.getLogger("lightpanda-markdown")
+logger = logging.getLogger("ai_web_fetch")
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s")
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -115,7 +115,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="lightpanda-markdown", lifespan=lifespan)
+app = FastAPI(title="ai_web_fetch", lifespan=lifespan)
 
 
 async def convert(

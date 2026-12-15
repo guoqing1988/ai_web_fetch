@@ -1,5 +1,5 @@
 [project]
-name = "lightpanda-markdown"
+name = "ai_web_fetch"
 version = "0.1.0"
 description = "URL to Markdown local HTTP service based on Lightpanda Browser"
 requires-python = ">=3.12"

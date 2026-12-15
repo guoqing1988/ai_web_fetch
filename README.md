@@ -1,4 +1,4 @@
-# lightpanda-markdown
+# ai_web_fetch
 
 把任意 URL 内容转换为 Markdown 的本机 HTTP 服务。
 底层使用 [Lightpanda Browser](https://github.com/lightpanda-io/browser) 官方二进制（`bin/lightpanda`，版本 1.0.9，支持 JS 执行）。
