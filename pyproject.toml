@@ -1,0 +1,15 @@
+[project]
+name = "lightpanda-markdown"
+version = "0.1.0"
+description = "URL to Markdown local HTTP service based on Lightpanda Browser"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.27",
+    "pytest>=8",
+]

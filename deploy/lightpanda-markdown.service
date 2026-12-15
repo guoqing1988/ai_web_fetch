@@ -1,0 +1,23 @@
+[Unit]
+Description=Lightpanda URL to Markdown HTTP service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=liu
+Group=liu
+WorkingDirectory=/data/www/wwwroot/lightpanda
+Environment=LIGHTPANDA_DISABLE_TELEMETRY=true
+Environment=LIGHTPANDA_DISABLE_CORE_DUMP=1
+Environment=http_proxy=http://127.0.0.1:7890
+Environment=https_proxy=http://127.0.0.1:7890
+Environment=no_proxy=localhost,127.0.0.1,::1
+ExecStart=/data/www/wwwroot/lightpanda/.venv/bin/python -m uvicorn app.server:app --host 127.0.0.1 --port 9710 --log-level info
+Restart=always
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
